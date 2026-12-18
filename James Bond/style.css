@@ -1,0 +1,641 @@
+                                                     /*HOME PAGE*/
+
+body{   
+    background-color: black ;
+    margin-left:0;
+    margin-right:0;
+    margin-top:0;
+    margin-bottom:0;
+    height:100%;
+}
+    
+.bg-image{
+    background: url("index/bond.jpg") no-repeat;
+    background-size: cover;
+    background-position: right top;
+    height:600pt;
+}
+   
+.titolo { 
+    color: rgb(15, 15, 15);
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+    height:50%;
+    font-size:50px;
+    /* posizione*/
+    padding-top:21%;
+    margin-right: 20%;   
+}
+
+nav {
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+    background-color: black;
+    text-decoration:none;
+    font-size: 20pt;
+}
+ 
+  /*SPAZIATURA*/ 
+nav li a {
+    text-decoration:none;
+    color: white;
+    margin-right:25pt;
+    padding:5pt;
+    overflow: hidden;
+}
+  
+nav li a:hover{
+    background-color: rgb(192, 11, 11);
+}
+
+nav li  {
+    display: inline-block;
+}
+ 
+.logo{
+    margin-right:2%;
+    margin-left:3%;
+    float:left;
+}
+ 
+.logo:hover{ 
+    transition: all 0.3s ease-out;
+    transform: scale(1.50);
+}
+
+                                                    /*STORIA*/
+.titolo_storia{
+   color: #ffffff;
+   text-align: center;
+   font-family: 'Raleway', sans-serif;
+   font-size: 50pt;
+   /* posizione*/
+   padding-top:3%;
+   padding-left:0%;
+}
+
+.capitolo{
+   padding-left:9.5%;
+   padding-right:8%;
+   padding-top:1%;
+}                                                
+
+.storia{
+   color:white;
+   /*text-align: left;*/
+   font-family: 'Raleway', sans-serif;
+   font-size: 25px;
+   text-align: justify;
+   line-height:40px;
+}
+
+.part{
+   color: red;
+}
+
+.spazziatura{
+   border:solid 2px red;
+   padding-left:3%;
+   padding-right:3%;
+   border-radius: 20px 20px 20px 20px;
+}
+
+#slider{
+   width:70%;
+   /* per centrare tutto */
+   display:flex; 
+   align-items: center; 
+   justify-content: center; 
+}
+  
+#video_slider{
+    width:100%; 
+}
+  
+#video_slider iframe {
+    width:100%;
+   display:none;
+}
+  
+#video_slider iframe:nth-child(1){
+     display:block;
+}
+  
+#avanti, #indietro {
+    width: 12%;
+    height: 12%;
+    background:black;
+    border: solid white 2px;
+    border-radius:25px;
+    font-size: 25px;
+    color: white;  
+    cursor: pointer;
+    outline:none;
+    transition:all 0.1s ease-in-out;
+}
+  
+#avanti:hover{
+    transform:scale(1.15);
+}
+  
+  
+#indietro:hover {
+    transform:scale(1.15);
+}
+  
+#avanti:active{
+    transform:scale(0.95);
+}
+  
+#indietro:active {
+  transform:scale(0.95);
+}
+  
+#trailer{
+   border:solid 2px red;
+   padding:3%;
+   border-radius: 20px 20px 20px 20px;
+   display: flex; 
+   align-items: center; 
+   justify-content: center; 
+   margin-right:8%;
+   margin-left:9.5%;
+}
+
+#tabella_astonmartin{
+   border:solid 2px red;
+   padding:3%;
+   border-radius: 20px 20px 20px 20px;
+   display: flex;
+   align-items:center; 
+   justify-content: center; 
+   margin-right:8%;
+   margin-left:9.5%;
+}
+
+.macchina{
+   width:43%;
+}
+
+#tabella_bondwoman{
+   border:solid 2px red;
+   padding:3%;
+   border-radius: 20px 20px 20px 20px;
+   display: flex;
+   align-items:center; 
+   justify-content: center; 
+   margin-right:8%;
+   margin-left:9.5%;
+}
+
+#woman{
+ width:22%;
+}
+
+#tabella_vodkamartini{  
+   border:solid 2px red;
+   padding:3%;
+   border-radius: 20px 20px 20px 20px;
+   display: flex;
+   align-items:center; 
+   justify-content: center; 
+   margin-right: 8%;
+   margin-left:9.5%;
+   margin-bottom:3%
+}
+
+.vodka_martini{
+   width:24%;
+}
+
+.riga{
+   display: table-row;
+}
+
+.cella{
+   border: 1px solid;
+   text-align:center;
+   display: table-cell;
+}
+
+                                                   /*PERSONAGGI */
+
+/* Il contenitore delle carte a fogli mobili: imposta la larghezza e l'altezza.*/
+
+
+.flip-card{
+   width: 300px;
+   height:240px; 
+   border:1px solid; 
+   padding: 5px; 
+   margin:50px;
+   margin-left:58px;
+   float:left;
+}
+
+/*FLIP CARD 1*/
+
+/* mi fa girare l'immagine al passaggio del mouse*/ 
+.flip-card:hover .flip-card-inner1 {
+   transform: rotateY(180deg); 
+}
+
+
+/* Questo contenitore è necessario per posizionare il fronte e il retro */
+.flip-card-inner1 {
+   position: relative;
+   width: 100%;
+   height: 100%;
+   text-align: center;
+   transition: transform 0.8s;
+   transform-style: preserve-3d;
+}
+
+/* posiziona la parte davanti e posteriore */
+.flip-card-front1, .flip-card-back1 {
+   position: absolute;
+   width: 100%;
+   height: 125%;
+   -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+}
+
+/* Modella il lato anteriore se manca l'immagine*/
+.flip-card-front1 {
+   background-color: #bbb;
+   color: black;
+   width:300px;
+   height:300px;
+}
+
+/* stile lato posteriore */
+.flip-card-back1 {
+   background-color:white;
+   color:black;
+   transform: rotateY(180deg);
+   opacity: 0.7;
+   font-family: 'Courier Prime', monospace;
+   font-family: 'Raleway', sans-serif;
+} 
+
+.titolo_pers{
+  color:red;
+}
+
+/*FLIPCARD 2 */
+
+.flip-card:hover .flip-card-inner2 {
+   transform: rotateY(180deg);
+}
+ 
+
+
+.flip-card-inner2 {
+   position: relative;
+   width: 100%;
+   height: 100%;
+   text-align: center;
+   transition:0.8s;
+   transform-style: preserve-3d;
+}
+
+
+
+.flip-card-front2,.flip-card-back2{
+   position:absolute;
+   width:100%;
+   height:125%;
+   -webkit-backface-visibility:hidden;
+   backface-visibility:hidden;
+}
+
+.flip-card-front1 {
+   background-color: #bbb;
+   color: black;
+}
+
+
+.flip-card-back2 {
+   background-color:white;
+   color:black;
+   transform: rotateY(180deg);
+   opacity: 0.7;
+   font-family: 'Courier Prime', monospace;
+   font-family: 'Raleway', sans-serif;
+} 
+
+/*FLIP CARD 3*/
+.flip-card:hover .flip-card-inner3 {
+    transform: rotateY(180deg);
+}
+
+.flip-card-inner3 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: 0.8s;
+    transform-style: preserve-3d;
+}
+  
+.flip-card-front3, .flip-card-back3 {
+    position: absolute;
+    width: 100%;
+    height:  125%;
+    -webkit-backface-visibility: hidden; /* Safari */
+    backface-visibility: hidden;
+}
+  
+  
+.flip-card-front3 {
+    background-color: #bbb;
+    color: black;
+}
+  
+  
+.flip-card-back3 {
+    background-color:white;
+    color:black;
+    transform: rotateY(180deg);
+    opacity: 0.7;
+
+    font-family: 'Courier Prime', monospace;
+    font-family: 'Raleway', sans-serif;
+} 
+
+  /*FLIP CARD 4*/
+
+.flip-card:hover .flip-card-inner4 {
+  transform: rotateY(180deg);
+}
+
+.flip-card-inner4 {
+   position: relative;
+   width: 100%;
+   height: 100%;
+   text-align: center;
+   transition: 0.8s;
+   transform-style: preserve-3d;
+}
+
+.flip-card-front4, .flip-card-back4{
+   position: absolute;
+   width: 100%;
+   height:  125%;
+   -webkit-backface-visibility: hidden; /* Safari */
+   backface-visibility: hidden;
+}
+
+
+.flip-card-front4 {
+   background-color: #bbb;
+   color: black;
+}
+
+
+.flip-card-back4 {
+   background-color:white;
+   color:black;
+   transform: rotateY(180deg);
+   opacity: 0.7;
+   font-family: 'Courier Prime', monospace;
+   font-family: 'Raleway', sans-serif;
+} 
+
+  /*FLIP CARD 5*/
+ .flip-card:hover .flip-card-inner5 {
+     transform: rotateY(180deg);
+}
+
+.flip-card-inner5 {
+   position: relative;
+   width: 100%;
+   height: 100%;
+   text-align: center;
+   transition: 0.8s;
+   transform-style: preserve-3d;
+}
+
+.flip-card-front5, .flip-card-back5 {
+   position: absolute;
+   width: 100%;
+   height: 125%;
+   -webkit-backface-visibility: hidden; /* Safari */
+   backface-visibility: hidden;
+}
+
+
+.flip-card-front5 {
+   background-color: #bbb;
+   color: black;
+}
+
+
+.flip-card-back5 {
+   background-color:white;
+   color:black;
+   transform: rotateY(180deg);
+   opacity: 0.7;
+
+   font-family: 'Courier Prime', monospace;
+   font-family: 'Raleway', sans-serif;
+} 
+  /*FLIP CARD 6*/
+   
+   .flip-card:hover .flip-card-inner6 {
+     transform: rotateY(180deg);
+  }
+
+  
+.flip-card-inner6 {
+   position: relative;
+   width: 100%;
+   height: 100%;
+   text-align: center;
+   transition: 0.8s;
+   transform-style: preserve-3d;
+}
+  
+  
+ 
+.flip-card-front6, .flip-card-back6 {
+    position: absolute;
+    width: 100%;
+    height: 125%;
+    -webkit-backface-visibility: hidden; /* Safari */
+    backface-visibility: hidden;
+}
+  
+ 
+.flip-card-front6 {
+    background-color: #bbb;
+    color: black;
+}
+  
+  
+.flip-card-back6 {
+    background-color:white;
+    color:black;
+    transform: rotateY(180deg);
+    opacity: 0.7;
+    font-family: 'Courier Prime', monospace;
+    font-family: 'Raleway', sans-serif;
+} 
+
+
+                                                            /*ABOUT_ME*/
+
+.titolo_missione{
+   color: white;
+   text-align: center;
+   margin-top:5%;
+   margin-bottom:3%;
+   font-family: 'Courier Prime', monospace;
+   font-family: 'Raleway', sans-serif;
+   font-size: 60px;
+}
+
+.audio{
+   text-align:center;
+}
+
+.descrizione{
+   border:solid 2px red;
+   padding:3%;
+   border-radius: 20px 20px 20px 20px;
+   margin:3%;
+   font-family: 'Courier Prime', monospace;
+   font-family: 'Raleway', sans-serif;
+   font-size: 20px;
+   line-height:40px
+}   
+  
+
+.missione{
+   color:red;
+   text-align:left;
+   margin-left:10%;
+   margin-right:8%;
+   margin-bottom:5%;
+}
+
+.missione_testo{
+  color:white;
+  text-align:right; 
+}
+
+
+.link{
+   color:white;
+}
+
+.qr_code{
+   text-align:right;
+   float:right;
+   padding-left:2%;
+   margin-right:10%;
+   margin-top:1%;
+}
+
+.qr_code:hover{
+   transform: scale(1.50);
+}
+
+.css{
+   text-align: center;
+}
+
+                                                           /* CODICE*/
+
+.codice_morse,.convertitore {
+   color:red;
+}
+    
+.t_codice{
+   color:white;
+   font-family:'Raleway', sans-serif;
+   font-size: 60px;
+   padding:0px;
+   text-align:center;
+   padding-top:3%; 
+}
+
+.t_codice2{
+   color:white;
+   font-family:'Raleway', sans-serif;
+   font-size: 60px;
+   text-align:center;
+   padding-top:3%; 
+}
+
+.morse{
+   color: #ffffff;
+   font-family:'Raleway', sans-serif;   
+   font-size: 25px;
+   text-align: justify;
+    /* posizione*/
+   padding-top:2%;
+   padding-left:2%;
+   line-height:40px;
+   padding:1%;
+}
+
+.info{
+   border:solid 2px red;
+   padding:1%;
+   border-radius: 20px 20px 20px 20px;
+   text-align: justify;
+   margin-right:2%;
+   margin-left:2%;
+   padding-bottom:1%; 
+}
+
+.t_comando{
+   font-family:'Raleway', sans-serif;
+   color:white;
+   font-size: 20px;
+   text-align:center;
+   margin-top:2%;
+}
+
+#convertitore{ 
+   font-family:'Raleway', sans-serif;
+   background-color:red;
+   color:white;
+   font-size: 15px;
+   padding-top:0px;
+   text-align:center;
+}
+
+          
+.in-out{
+   border:solid 2px red;
+   border-radius: 20px 20px 20px 20px;
+   padding:3%;
+   padding-left:20%;
+   padding-right:20%;
+   height:20%;
+   margin-left:2%; 
+   margin-right:2%;
+   margin-bottom:3%; 
+}
+
+.input_cella{
+   line-height: 0px;
+   border: 1px solid;
+   text-align:center;
+   padding-top:2%;
+}
+  
+.area{
+    width:100%;
+    height:auto;
+}
+  
+#convertitore:hover{
+   transform: scale(1.20);
+}
+
+.intro{
+   font-family:'Raleway', sans-serif;
+}
